@@ -1,18 +1,31 @@
 @charset "UTF8";
 
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Pacifico&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Sevillana&display=swap');
+
+:root{
+    --font1:  Verdana, Geneva, Tahoma, sans-serif;
+    --font2: "Sevillana", cursive;
+    --font3: 'Oswald';
+}
 *{
     margin: 0px;
     padding: 0px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 html, body{
     min-height: 100vh;
     background-color: #69696971;
+    font-family: var(--font1);
+    background-image: url("imagens/Segunda.jpg");
 }
 
 header{
     background-color: black;
     color: white;
     text-align: center;
+    font-family: var(--font2);
 
 }
 header > h1{
@@ -33,24 +46,52 @@ a:hover{
     text-decoration: underline;
     font-size: 25px;
     color: #f8d2d2;
+    font-family: var(--font2);
 }
  section.normal{
-    background-image: url("imagens/Primeira.jpg");
-    background-color: aliceblue;
+    background-color: #ffffff;
     color: #000000;
+  
  }
  section.imagem{
     background-color: #f8d2d2;
-
+    color: white;
+    background-attachment: fixed;
+    background-size: cover;
  }
  section.imagem > p{
     width: 350px;
-    background-color: #00000069;
-    
+    background-color: #91898969;    
+   
+ }
+ section#img1{
+    background-image: url(../imagens/Segunda.jpg);
+    background-repeat: no-repeat;
+   
+ }
+ section#img2{
+    background-image: url(../imagens/Primeira.jpg);
+    background-repeat: no-repeat;
+    background-position:  center center;
+   
  }
  section{
-    padding-top: 10vh;
-    padding-bottom: 10vh;
+    padding-top: 15vh;
+    padding-bottom: 20vh;
     line-height: 2em;
     padding-left: 25px;
+   
  }
+ section > p{
+    font-family: var(--font2);
+    font-size: 2em;
+    padding-bottom: 1em;
+ }
+ footer{
+    background-color: #000000;
+ }
+footer > p{
+    color: white;
+    text-align: center;
+    font-family: var(--font3);
+}
